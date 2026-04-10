@@ -1,0 +1,25 @@
+{
+  "overview": "A modern, professional personal portfolio website for a Data Engineer with experience at Infosys. Showcases technical skills, real-world projects, and expertise in big data technologies to impress recruiters.",
+  "features": [
+    "Hero section with animated headline and call-to-action",
+    "Categorized skills grid with icons (Python, PySpark, Kafka, Airflow, etc.)",
+    "Infosys experience timeline with impactful bullet points",
+    "Project cards for Real-Time Analytics and AI Legal Assistant",
+    "Dark/light mode toggle",
+    "Smooth scroll animations on section entry",
+    "Download Resume button",
+    "Contact form with validation",
+    "Social links (GitHub, LinkedIn, Email, LeetCode)",
+    "Fully responsive: mobile, tablet, desktop"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "data-engineering",
+    "personal-website",
+    "dark-mode",
+    "responsive",
+    "animations"
+  ],
+  "last_updated": "2026-04-10T20:47:48.512Z"
+}
